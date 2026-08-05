@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto-Master | Warsztat Wrocław</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Górny pasek z nowym przyciskiem Dark Mode -->
+    <nav class="navbar">
+        <div class="logo"><i class="fa-solid fa-wrench"></i> Auto-Master</div>
+        <div class="nav-controls">
+            <span class="phone"><i class="fa-solid fa-phone"></i> 123 456 789</span>
+            <button id="darkModeToggle" class="dark-btn"><i class="fa-solid fa-moon"></i></button>
+        </div>
+    </nav>
+
+    <header class="hero fade-in">
+        <div class="hero-content">
+            <h1>Twój samochód w dobrych rękach</h1>
+            <p>Najlepszy warsztat na Dolnym Śląsku. Diagnozujemy, naprawiamy i oddajemy gotowe do drogi.</p>
+            <a href="tel:+48123456789" class="btn"><i class="fa-solid fa-calendar-check"></i> Umów wizytę</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sekcja z linkami nawigacyjnymi (bez zmian) -->
+        <section class="quick-links slide-up">
+            <div class="links-grid">
+                <a href="#cennik" class="link-card"><i class="fa-solid fa-tags icon"></i><h3>Cennik</h3><p>Sprawdź koszty usług</p></a>
+                <a href="#godziny" class="link-card"><i class="fa-solid fa-clock icon"></i><h3>Godziny Otwarcia</h3><p>Zobacz, kiedy pracujemy</p></a>
+                <a href="#kontakt" class="link-card"><i class="fa-solid fa-map-location-dot icon"></i><h3>Jak dojechać</h3><p>Wyznacz trasę do warsztatu</p></a>
+            </div>
+        </section>
+
+        <!-- KAFELKI USŁUG (Teraz są klikalne!) -->
+        <section class="services slide-up">
+            <h2>W czym możemy pomóc?</h2>
+            <div class="services-grid">
+                <a href="#oleje" class="service-card">
+                    <i class="fa-solid fa-oil-can icon"></i>
+                    <h3>Filtry i Oleje</h3>
+                    <p class="click-info">Kliknij, by poznać szczegóły</p>
+                </a>
+                <a href="#zawieszenie" class="service-card">
+                    <i class="fa-solid fa-car-burst icon"></i>
+                    <h3>Zawieszenie</h3>
+                    <p class="click-info">Kliknij, by poznać szczegóły</p>
+                </a>
+                <a href="#diagnostyka" class="service-card">
+                    <i class="fa-solid fa-laptop-medical icon"></i>
+                    <h3>Diagnostyka</h3>
+                    <p class="click-info">Kliknij, by poznać szczegóły</p>
+                </a>
+                <a href="#klimatyzacja" class="service-card">
+                    <i class="fa-solid fa-snowflake icon"></i>
+                    <h3>Klimatyzacja</h3>
+                    <p class="click-info">Kliknij, by poznać szczegóły</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- NOWA SEKCJA: Szczegółowe opisy usług -->
+        <section class="content-section slide-up">
+            <h2>Szczegóły naszych napraw</h2>
+            <p>Specjalizujemy się w obsłudze marek premium: <strong>BMW, Audi, Mercedes-Benz, Porsche oraz Lexus</strong>. Do każdego auta podchodzimy z najwyższą starannością.</p>
+            
+            <div id="oleje" class="service-detail">
+                <h3><i class="fa-solid fa-oil-can"></i> Serwis Olejowy i Filtry</h3>
+                <p>Nie oszczędzamy na smarowaniu. Zalewamy silniki wyłącznie olejami najwyższej klasy: <strong>Motul, Liqui Moly, Millers Oils oraz oryginalnymi olejami OEM</strong>. Oferujemy klasyczną wymianę grawitacyjną w silnikach oraz <strong>dynamiczną wymianę oleju w automatycznych skrzyniach biegów</strong> (DSG, ZF, Tiptronic). Przy każdej wymianie stosujemy markowe filtry Knecht lub Mann-Filter.</p>
+            </div>
+
+            <div id="zawieszenie" class="service-detail">
+                <h3><i class="fa-solid fa-car-burst"></i> Układ Zawieszenia i Hamulce</h3>
+                <p>Twoje bezpieczeństwo zależy od tego układu. Wymieniamy amortyzatory, wahacze i tuleje korzystając z części <strong>Lemförder, Sachs i TRW</strong>. Po każdej ingerencji w zawieszenie wykonujemy precyzyjną <strong>geometrię kół 3D</strong>, co gwarantuje równe zużycie opon i pewne prowadzenie. Montujemy również tarcze i klocki ceramiczne, które nie brudzą felg.</p>
+            </div>
+
+            <div id="diagnostyka" class="service-detail">
+                <h3><i class="fa-solid fa-laptop-medical"></i> Zaawansowana Diagnostyka</h3>
+                <p>Posiadamy oryginalne komputery diagnostyczne (m.in. Bosch KTS, VCDS dla grupy VAG, ISTA dla BMW). Nie tylko "kasujemy błędy", ale szukamy ich przyczyny. Oferujemy <strong>kodowanie wtryskiwaczy, adaptację podzespołów, wypalanie filtrów DPF/FAP</strong> oraz profesjonalny chiptuning i aktualizację sterowników silnika.</p>
+            </div>
+
+            <div id="klimatyzacja" class="service-detail">
+                <h3><i class="fa-solid fa-snowflake"></i> Serwis Klimatyzacji</h3>
+                <p>Kompleksowa obsługa zarówno starszych układów (czynnik R134a), jak i nowych aut (ekologiczny czynnik R1234yf). Przeprowadzamy testy szczelności przy użyciu <strong>Hydrogenu (azot z wodorem)</strong>, co pozwala wykryć najdrobniejsze nieszczelności. Dodatkowo oferujemy głębokie odgrzybianie metodą ozonowania, które zabija 99% bakterii i wirusów.</p>
+            </div>
+        </section>
+
+        <!-- Stara sekcja Cennik (bez zmian) -->
+        <section id="cennik" class="content-section slide-up">
+            <h2>Cennik podstawowych usług</h2>
+            <table class="price-table">
+                <tr><th>Rodzaj usługi</th><th>Cena (od)</th></tr>
+                <tr><td>Wymiana oleju i filtra (robocizna)</td><td>100 zł</td></tr>
+                <tr><td>Wymiana klocków hamulcowych (oś)</td><td>150 zł</td></tr>
+                <tr><td>Diagnostyka komputerowa (odczyt błędów)</td><td>100 zł</td></tr>
+                <tr><td>Serwis klimatyzacji (z ozonowaniem)</td><td>250 zł</td></tr>
+            </table>
+        </section>
+
+        <!-- Stara sekcja Godziny i Kontakt (bez zmian) -->
+        <section id="godziny" class="content-section slide-up">
+            <h2>Godziny Otwarcia & Dojazd</h2>
+            <div class="info-container">
+                <div class="hours">
+                    <p><strong>Poniedziałek - Piątek:</strong> 08:00 - 17:00</p>
+                    <p><strong>Sobota:</strong> 09:00 - 13:00</p>
+                    <br>
+                    <h3 id="kontakt">Adres Warsztatu:</h3>
+                    <p>ul. Krakowska 15, 50-425 Wrocław</p>
+                </div>
+                <div class="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d160246.5298099307!2d16.852843840673323!3d51.12724492751333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470fe9c2d4b58abf%3A0xb70956aec205e0f5!2zV3JvY8WCYXc!5e0!3m2!1spl!2spl!4v1700000000000!5m2!1spl!2spl" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+        
+
+    <footer>
+        <p>&copy; 2026 Auto-Master. Stworzone dla nauki.</p>
+    </footer>
+
+    <!-- Ładowanie pliku JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

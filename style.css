@@ -1,0 +1,182 @@
+html {
+    scroll-behavior: smooth; /* Płynne przewijanie strony do kotwic! */
+}
+/* --- ZMIENNE CSS (KOLORY DLA TRYBU JASNEGO) --- */
+:root {
+    --bg-color: #f4f7f6;
+    --text-color: #333;
+    --card-bg: #ffffff;
+    --card-shadow: rgba(0,0,0,0.08);
+    --accent: #e74c3c;
+    --nav-bg: #111;
+}
+
+/* --- ZMIENNE DLA TRYBU CIEMNEGO --- */
+body.dark-mode {
+    --bg-color: #1a1a24;
+    --text-color: #f4f7f6;
+    --card-bg: #2b2b36;
+    --card-shadow: rgba(0,0,0,0.4);
+}
+
+/* --- GLOBALNE USTAWIENIA --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.4s ease, color 0.4s ease; /* Płynne przejście trybu ciemnego */
+}
+
+/* --- NAWIGACJA I PRZYCISK TRYBU CIEMNEGO --- */
+.navbar {
+    background-color: var(--nav-bg);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo { font-size: 1.2em; font-weight: 700; color: var(--accent); }
+
+.nav-controls { display: flex; align-items: center; gap: 20px; }
+
+.dark-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+.dark-btn:hover { color: var(--accent); }
+
+/* --- HERO SECTION --- */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1530906358829-e84b2769270f?w=1600&q=80') center/cover;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+.hero h1 { font-size: 3.5em; margin-bottom: 10px; }
+.hero p { font-size: 1.2em; margin-bottom: 30px; color: #ddd; }
+
+/* --- GŁÓWNY PRZYCISK --- */
+.btn {
+    display: inline-block;
+    background-color: var(--accent);
+    color: white;
+    text-decoration: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+.btn:hover { transform: scale(1.05); background-color: #c0392b; }
+
+/* --- SIATKI (GRID) DLA KAFELKÓW --- */
+.services, .quick-links {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.services h2 { text-align: center; margin-bottom: 30px; }
+
+.services-grid, .links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* --- KAFELKI (Wspólny styl dla usług i linków) --- */
+.service-card, .link-card {
+    background-color: var(--card-bg);
+    padding: 40px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 30px var(--card-shadow);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-top: 4px solid transparent;
+    text-decoration: none; /* Usuwa podkreślenie linków */
+    color: var(--text-color);
+    display: block; /* Sprawia, że cały kafelek z linkiem jest klikalny */
+}
+
+.service-card:hover, .link-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px var(--card-shadow);
+    border-top: 4px solid var(--accent);
+}
+
+.icon { font-size: 2.5em; color: var(--accent); margin-bottom: 15px; }
+
+footer { background-color: var(--nav-bg); color: #777; text-align: center; padding: 30px; }
+
+/* --- ANIMACJE --- */
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+.fade-in { animation: fadeIn 1s ease-out; }
+.slide-up { animation: slideUp 0.8s ease-out both; }
+
+/* --- STYLE DLA NOWYCH SEKCJI (CENNIK I KONTAKT) --- */
+.content-section {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px var(--card-shadow);
+    text-align: center;
+}
+
+/* --- WYGLĄD TABELI CENNIKA --- */
+.price-table {
+    width: 100%;
+    border-collapse: collapse; /* Łączy linie siatki ze sobą */
+    margin-top: 30px;
+    text-align: left;
+}
+
+.price-table th, .price-table td {
+    padding: 15px 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+body.dark-mode .price-table th, 
+body.dark-mode .price-table td {
+    border-bottom: 1px solid #444; /* Ciemniejsze linie dla trybu ciemnego */
+}
+
+.price-table th {
+    background-color: var(--accent);
+    color: white;
+    font-size: 1.1em;
+}
+
+/* --- UKŁAD GODZIN I MAPY OBOK SIEBIE --- */
+.info-container {
+    display: flex;
+    flex-wrap: wrap; /* Pozwala zawijać wiersze na telefonie */
+    gap: 30px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.hours, .map {
+    flex: 1; /* Obie sekcje zajmują równo po 50% miejsca */
+    min-width: 300px; /* Na małych ekranach nie będą węższe niż 300px */
+}
+
+.map iframe {
+    border-radius: 8px; /* Zaokrąglone rogi mapy */
+    box-shadow: 0 5px 15px var(--card-shadow);
+}
